@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #fcf9f3;
+  --color-background: #fcf9f3;
+  --color-surface-bright: #fcf9f3;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f3ed;
+  --color-surface-container: #f0eee8;
+  --color-surface-container-high: #ebe8e2;
+  --color-surface-container-highest: #e5e2dc;
+  --color-surface-variant: #e5e2dc;
+  --color-surface-dim: #dcdad4;
+
+  --color-primary: #000000;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1d1b1a;
+  --color-on-primary-container: #868381;
+  --color-primary-fixed: #e6e1df;
+  --color-primary-fixed-dim: #cac6c3;
+  --color-on-primary-fixed: #1d1b1a;
+  --color-on-primary-fixed-variant: #484645;
+  --color-inverse-primary: #cac6c3;
+
+  --color-secondary: #725b38;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #fedeb2;
+  --color-on-secondary-container: #78603e;
+  --color-secondary-fixed: #fedeb2;
+  --color-secondary-fixed-dim: #e0c298;
+  --color-on-secondary-fixed: #281800;
+  --color-on-secondary-fixed-variant: #584323;
+
+  --color-tertiary: #000000;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #231916;
+  --color-on-tertiary-container: #90817b;
+  --color-tertiary-fixed: #f1dfd8;
+  --color-tertiary-fixed-dim: #d4c3bd;
+  --color-on-tertiary-fixed: #231916;
+  --color-on-tertiary-fixed-variant: #504440;
+
+  --color-on-surface: #1c1c18;
+  --color-on-background: #1c1c18;
+  --color-on-surface-variant: #4b4640;
+  --color-outline: #7c766f;
+  --color-outline-variant: #cdc5bd;
+  --color-surface-tint: #605e5c;
+  --color-inverse-surface: #31312d;
+  --color-inverse-on-surface: #f3f0ea;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --font-display-hero: "Playfair Display", Georgia, serif;
+  --font-title-editorial: "Playfair Display", Georgia, serif;
+  --font-headline-lg: "Playfair Display", Georgia, serif;
+  --font-headline-md: "Playfair Display", Georgia, serif;
+  --font-headline-sm: "Playfair Display", Georgia, serif;
+  --font-body-lg: "Montserrat", system-ui, sans-serif;
+  --font-body-md: "Montserrat", system-ui, sans-serif;
+  --font-label-caps: "Montserrat", system-ui, sans-serif;
+  --font-label-sm: "Montserrat", system-ui, sans-serif;
+  --font-caption: "Montserrat", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #fcf9f3;
+    color: #1c1c18;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    overscroll-behavior: none;
+    font-family: "Montserrat", system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
